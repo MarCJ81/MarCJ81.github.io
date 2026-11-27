@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marcj81.github.io/onetap-market/sitemap.xml
+Sitemap: https://marcj81.github.io/portal-hub/sitemap.xml
